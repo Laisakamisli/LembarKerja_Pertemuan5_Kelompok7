@@ -21,7 +21,7 @@ Bisnis Digital
 Di sini angka untuk range pakai angka tanggal lahir/bulan lahir dari masing-masing anggota.
 * conditional statement 
 bagian if, if-else dikerjakan oleh AndiAlam
-bagian if, if-elif-else dikerjakan oleh Abyan
+bagian nested if-else, if-elif-else dikerjakan oleh Abyan
 * transfer statement  
 Arni
 * iterative statement 
